@@ -1,0 +1,91 @@
+<svg width="1440" height="900" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1440" height="900" fill="#070A0F"/>
+  <rect x="28" y="24" width="1384" height="72" rx="18" fill="#111722" stroke="#273244"/>
+  <text x="56" y="68" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial" font-size="25" font-weight="800">Biometrics</text>
+  <text x="210" y="68" fill="#8EA0B8" font-family="Inter,Segoe UI,Arial" font-size="14">Opt-in local recognition module</text>
+  <rect x="1070" y="38" width="144" height="40" rx="12" fill="#0E372E" stroke="#31D49B"/>
+  <text x="1094" y="63" fill="#D5FFED" font-family="Inter,Segoe UI,Arial" font-size="14" font-weight="800">Local DB</text>
+  <rect x="1232" y="38" width="132" height="40" rx="12" fill="#241B05" stroke="#FBBF24"/>
+  <text x="1256" y="63" fill="#FFF5CC" font-family="Inter,Segoe UI,Arial" font-size="14" font-weight="800">Opt-in</text>
+
+  <rect x="40" y="124" width="410" height="720" rx="20" fill="#111722" stroke="#273244"/>
+  <text x="68" y="166" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial" font-size="20" font-weight="800">Known People</text>
+  <rect x="68" y="196" width="354" height="44" rx="12" fill="#080C13" stroke="#334155"/>
+  <text x="92" y="224" fill="#7F8EA4" font-family="Inter,Segoe UI,Arial" font-size="14">Search name, role, document...</text>
+  <g>
+    <rect x="68" y="270" width="354" height="92" rx="16" fill="#0B1018" stroke="#31D49B"/>
+    <circle cx="112" cy="316" r="26" fill="#0E372E" stroke="#31D49B"/>
+    <text x="104" y="325" fill="#D5FFED" font-family="Inter,Segoe UI,Arial" font-size="22" font-weight="800">A</text>
+    <text x="154" y="304" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial" font-size="16" font-weight="800">Alex Morgan</text>
+    <text x="154" y="330" fill="#91A1B7" font-family="Inter,Segoe UI,Arial" font-size="13">Security lead - active</text>
+  </g>
+  <g>
+    <rect x="68" y="382" width="354" height="92" rx="16" fill="#0B1018" stroke="#334155"/>
+    <circle cx="112" cy="428" r="26" fill="#17202C" stroke="#35445A"/>
+    <text x="104" y="437" fill="#CAD5E6" font-family="Inter,Segoe UI,Arial" font-size="22" font-weight="800">M</text>
+    <text x="154" y="416" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial" font-size="16" font-weight="800">Maya Chen</text>
+    <text x="154" y="442" fill="#91A1B7" font-family="Inter,Segoe UI,Arial" font-size="13">Operations - active</text>
+  </g>
+  <g>
+    <rect x="68" y="494" width="354" height="92" rx="16" fill="#0B1018" stroke="#334155"/>
+    <circle cx="112" cy="540" r="26" fill="#241B05" stroke="#FBBF24"/>
+    <text x="105" y="549" fill="#FFF5CC" font-family="Inter,Segoe UI,Arial" font-size="22" font-weight="800">R</text>
+    <text x="154" y="528" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial" font-size="16" font-weight="800">R. Visitor</text>
+    <text x="154" y="554" fill="#91A1B7" font-family="Inter,Segoe UI,Arial" font-size="13">Temporary - inactive</text>
+  </g>
+
+  <rect x="480" y="124" width="496" height="720" rx="20" fill="#111722" stroke="#273244"/>
+  <text x="508" y="166" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial" font-size="20" font-weight="800">Enroll Person</text>
+  <text x="508" y="192" fill="#91A1B7" font-family="Inter,Segoe UI,Arial" font-size="14">Three angles are required for robust local matching.</text>
+  <rect x="508" y="226" width="438" height="46" rx="12" fill="#080C13" stroke="#334155"/>
+  <text x="530" y="255" fill="#D1D8E5" font-family="Inter,Segoe UI,Arial" font-size="14">Full name</text>
+  <rect x="508" y="292" width="206" height="46" rx="12" fill="#080C13" stroke="#334155"/>
+  <text x="530" y="321" fill="#D1D8E5" font-family="Inter,Segoe UI,Arial" font-size="14">Role / relation</text>
+  <rect x="740" y="292" width="206" height="46" rx="12" fill="#080C13" stroke="#334155"/>
+  <text x="762" y="321" fill="#D1D8E5" font-family="Inter,Segoe UI,Arial" font-size="14">Optional document</text>
+  <rect x="508" y="358" width="438" height="86" rx="12" fill="#080C13" stroke="#334155"/>
+  <text x="530" y="390" fill="#D1D8E5" font-family="Inter,Segoe UI,Arial" font-size="14">Short notes</text>
+  <g>
+    <rect x="508" y="478" width="132" height="132" rx="18" fill="#0B1018" stroke="#20D9EE"/>
+    <circle cx="574" cy="530" r="30" fill="#182536" stroke="#20D9EE"/>
+    <path d="M542 584c10-28 54-28 64 0" stroke="#20D9EE" stroke-width="3"/>
+    <text x="552" y="638" fill="#DFFBFF" font-family="Inter,Segoe UI,Arial" font-size="13" font-weight="800">Front</text>
+  </g>
+  <g>
+    <rect x="660" y="478" width="132" height="132" rx="18" fill="#0B1018" stroke="#20D9EE"/>
+    <path d="M710 508c38 6 38 62 4 76" stroke="#20D9EE" stroke-width="4"/>
+    <path d="M690 584c20 20 52 10 62-4" stroke="#20D9EE" stroke-width="3"/>
+    <text x="700" y="638" fill="#DFFBFF" font-family="Inter,Segoe UI,Arial" font-size="13" font-weight="800">Left profile</text>
+  </g>
+  <g>
+    <rect x="812" y="478" width="132" height="132" rx="18" fill="#0B1018" stroke="#20D9EE"/>
+    <path d="M894 508c-38 6-38 62-4 76" stroke="#20D9EE" stroke-width="4"/>
+    <path d="M914 584c-20 20-52 10-62-4" stroke="#20D9EE" stroke-width="3"/>
+    <text x="848" y="638" fill="#DFFBFF" font-family="Inter,Segoe UI,Arial" font-size="13" font-weight="800">Right profile</text>
+  </g>
+  <rect x="508" y="692" width="166" height="48" rx="14" fill="#0B3B45" stroke="#20D9EE"/>
+  <text x="546" y="722" fill="#DFFBFF" font-family="Inter,Segoe UI,Arial" font-size="15" font-weight="800">Create person</text>
+  <text x="508" y="780" fill="#91A1B7" font-family="Inter,Segoe UI,Arial" font-size="13">Original photos are not stored by default.</text>
+
+  <rect x="1006" y="124" width="394" height="720" rx="20" fill="#111722" stroke="#273244"/>
+  <text x="1034" y="166" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial" font-size="20" font-weight="800">Live Recognition</text>
+  <rect x="1034" y="204" width="338" height="250" rx="16" fill="#0B1018" stroke="#334155"/>
+  <rect x="1088" y="256" width="126" height="126" rx="14" stroke="#31D49B" stroke-width="3"/>
+  <rect x="1092" y="222" width="224" height="36" rx="10" fill="#06160F" stroke="#31D49B"/>
+  <text x="1110" y="246" fill="#D5FFED" font-family="Inter,Segoe UI,Arial" font-size="13" font-weight="800">Alex Morgan - 89%</text>
+  <rect x="1156" y="310" width="186" height="118" rx="14" fill="#080C13" stroke="#334155"/>
+  <text x="1178" y="342" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial" font-size="15" font-weight="800">Alex Morgan</text>
+  <text x="1178" y="370" fill="#91A1B7" font-family="Inter,Segoe UI,Arial" font-size="13">Security lead</text>
+  <text x="1178" y="394" fill="#91A1B7" font-family="Inter,Segoe UI,Arial" font-size="13">ID: hidden in demo</text>
+  <text x="1178" y="418" fill="#91A1B7" font-family="Inter,Segoe UI,Arial" font-size="13">No photos shown</text>
+  <text x="1034" y="512" fill="#E2E8F0" font-family="Inter,Segoe UI,Arial" font-size="15" font-weight="800">Recognition Policy</text>
+  <g fill="#0B1018" stroke="#334155">
+    <rect x="1034" y="540" width="338" height="54" rx="14"/>
+    <rect x="1034" y="608" width="338" height="54" rx="14"/>
+    <rect x="1034" y="676" width="338" height="54" rx="14"/>
+  </g>
+  <text x="1058" y="574" fill="#D1D8E5" font-family="Inter,Segoe UI,Arial" font-size="14">Persistence: 3 confirmations</text>
+  <text x="1058" y="642" fill="#D1D8E5" font-family="Inter,Segoe UI,Arial" font-size="14">Match threshold: configurable</text>
+  <text x="1058" y="710" fill="#D1D8E5" font-family="Inter,Segoe UI,Arial" font-size="14">Unknown events: optional</text>
+</svg>
+

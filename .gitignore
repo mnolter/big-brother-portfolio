@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
+dist/
+build/
+*.db
+*.sqlite
+*.sqlite3
+*.pt
+*.onnx
+*.engine
+

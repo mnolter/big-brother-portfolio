@@ -1,0 +1,58 @@
+<svg width="1440" height="900" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1440" height="900" fill="#070A0F"/>
+  <rect x="24" y="20" width="1392" height="66" rx="16" fill="#111722" stroke="#273244"/>
+  <text x="48" y="58" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial" font-size="24" font-weight="800">Cameras</text>
+  <rect x="506" y="30" width="426" height="46" rx="14" fill="#080C13" stroke="#2B3648"/>
+  <text x="540" y="59" fill="#9AA8BC" font-family="Inter,Segoe UI,Arial" font-size="14">Inspection</text>
+  <rect x="646" y="38" width="88" height="30" rx="10" fill="#0B3B45" stroke="#20D9EE"/>
+  <text x="668" y="58" fill="#DFFBFF" font-family="Inter,Segoe UI,Arial" font-size="13" font-weight="800">2x2 Wall</text>
+  <text x="766" y="59" fill="#9AA8BC" font-family="Inter,Segoe UI,Arial" font-size="14">3x2</text>
+  <text x="844" y="59" fill="#9AA8BC" font-family="Inter,Segoe UI,Arial" font-size="14">3x3</text>
+  <rect x="1200" y="32" width="168" height="42" rx="12" fill="#0E372E" stroke="#31D49B"/>
+  <text x="1232" y="58" fill="#D5FFED" font-family="Inter,Segoe UI,Arial" font-size="14" font-weight="800">Camera active</text>
+
+  <g>
+    <rect x="32" y="112" width="672" height="378" rx="16" fill="#111722" stroke="#2A364A"/>
+    <rect x="48" y="144" width="640" height="320" rx="10" fill="#171D27"/>
+    <path d="M48 392 C180 300 294 414 416 312 C512 234 604 310 688 242 L688 464 L48 464 Z" fill="#223241"/>
+    <rect x="188" y="188" width="218" height="198" rx="8" stroke="#20D9EE" stroke-width="3"/>
+    <rect x="190" y="158" width="156" height="34" rx="8" fill="#061014" stroke="#20D9EE"/>
+    <text x="204" y="181" fill="#DFFBFF" font-family="Inter,Segoe UI,Arial" font-size="13" font-weight="800">person 91%</text>
+    <rect x="428" y="280" width="102" height="82" rx="8" stroke="#FBBF24" stroke-width="3"/>
+    <rect x="430" y="250" width="158" height="34" rx="8" fill="#181204" stroke="#FBBF24"/>
+    <text x="444" y="273" fill="#FFF5CC" font-family="Inter,Segoe UI,Arial" font-size="13" font-weight="800">cell phone 86%</text>
+    <text x="58" y="134" fill="#E2E8F0" font-family="Inter,Segoe UI,Arial" font-size="14" font-weight="800">Lobby / Main</text>
+  </g>
+
+  <g>
+    <rect x="736" y="112" width="672" height="378" rx="16" fill="#111722" stroke="#2A364A"/>
+    <rect x="752" y="144" width="640" height="320" rx="10" fill="#151B24"/>
+    <path d="M752 220 L1392 160 L1392 464 L752 464 Z" fill="#1D2D35"/>
+    <rect x="1002" y="214" width="172" height="154" rx="8" stroke="#31D49B" stroke-width="3"/>
+    <rect x="1004" y="184" width="182" height="34" rx="8" fill="#06160F" stroke="#31D49B"/>
+    <text x="1018" y="207" fill="#D5FFED" font-family="Inter,Segoe UI,Arial" font-size="13" font-weight="800">known person 89%</text>
+    <text x="762" y="134" fill="#E2E8F0" font-family="Inter,Segoe UI,Arial" font-size="14" font-weight="800">North Entrance</text>
+  </g>
+
+  <g>
+    <rect x="32" y="520" width="672" height="378" rx="16" fill="#111722" stroke="#2A364A"/>
+    <rect x="48" y="552" width="640" height="320" rx="10" fill="#111827"/>
+    <path d="M48 552 H688 V872 H48 Z" fill="#111827"/>
+    <path d="M48 740 C220 620 360 730 518 610 C590 555 646 590 688 568 V872 H48 Z" fill="#253142"/>
+    <rect x="312" y="636" width="118" height="88" rx="8" stroke="#FF647C" stroke-width="3"/>
+    <rect x="314" y="606" width="234" height="34" rx="8" fill="#1B070C" stroke="#FF647C"/>
+    <text x="328" y="629" fill="#FFD7DE" font-family="Inter,Segoe UI,Arial" font-size="13" font-weight="800">possible blade object 77%</text>
+    <text x="58" y="542" fill="#E2E8F0" font-family="Inter,Segoe UI,Arial" font-size="14" font-weight="800">Warehouse ROI</text>
+  </g>
+
+  <g>
+    <rect x="736" y="520" width="672" height="378" rx="16" fill="#111722" stroke="#2A364A"/>
+    <rect x="752" y="552" width="640" height="320" rx="10" fill="#0A0F16"/>
+    <line x1="752" y1="640" x2="1392" y2="640" stroke="#263244"/>
+    <line x1="752" y1="744" x2="1392" y2="744" stroke="#263244"/>
+    <path d="M836 582H1298V832H836Z" stroke="#20D9EE" stroke-width="2" stroke-dasharray="8 8"/>
+    <text x="762" y="542" fill="#E2E8F0" font-family="Inter,Segoe UI,Arial" font-size="14" font-weight="800">Restricted Area</text>
+    <text x="970" y="708" fill="#7F8EA4" font-family="Inter,Segoe UI,Arial" font-size="18" font-weight="700">No active detections</text>
+  </g>
+</svg>
+

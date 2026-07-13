@@ -1,0 +1,88 @@
+<svg width="1440" height="900" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1440" height="900" fill="#070A0F"/>
+  <rect x="24" y="20" width="1392" height="76" rx="18" fill="#111722" stroke="#273244"/>
+  <rect x="44" y="36" width="44" height="44" rx="12" fill="#0B3B45" stroke="#20D9EE"/>
+  <path d="M66 48l13 6v10c0 8-5 13-13 16-8-3-13-8-13-16V54l13-6z" stroke="#B7F7FF" stroke-width="2"/>
+  <text x="106" y="52" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial" font-size="24" font-weight="700">Big Brother</text>
+  <text x="106" y="76" fill="#8EA0B8" font-family="Inter,Segoe UI,Arial" font-size="14">Local-first intelligent surveillance console</text>
+  <rect x="520" y="34" width="398" height="48" rx="14" fill="#080C13" stroke="#2B3648"/>
+  <text x="552" y="64" fill="#E2E8F0" font-family="Inter,Segoe UI,Arial" font-size="14" font-weight="700">Home</text>
+  <text x="642" y="64" fill="#9AA8BC" font-family="Inter,Segoe UI,Arial" font-size="14">Cameras</text>
+  <text x="762" y="64" fill="#9AA8BC" font-family="Inter,Segoe UI,Arial" font-size="14">Events</text>
+  <text x="864" y="64" fill="#9AA8BC" font-family="Inter,Segoe UI,Arial" font-size="14">AI</text>
+  <rect x="1064" y="36" width="142" height="42" rx="12" fill="#0E372E" stroke="#31D49B"/>
+  <circle cx="1086" cy="57" r="6" fill="#31D49B"/>
+  <text x="1102" y="62" fill="#D5FFED" font-family="Inter,Segoe UI,Arial" font-size="14" font-weight="700">Online</text>
+  <rect x="1220" y="36" width="164" height="42" rx="12" fill="#1C2633" stroke="#35445A"/>
+  <text x="1244" y="62" fill="#C9D4E5" font-family="Inter,Segoe UI,Arial" font-size="14" font-weight="700">4 active cameras</text>
+
+  <text x="40" y="150" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial" font-size="38" font-weight="800">Operations Overview</text>
+  <text x="40" y="178" fill="#91A1B7" font-family="Inter,Segoe UI,Arial" font-size="16">Daily command center for camera status, alerts and system health.</text>
+  <rect x="1128" y="132" width="258" height="56" rx="16" fill="#0B3B45" stroke="#20D9EE"/>
+  <text x="1184" y="167" fill="#DFFBFF" font-family="Inter,Segoe UI,Arial" font-size="16" font-weight="800">Open Active View</text>
+
+  <g>
+    <rect x="40" y="226" width="316" height="154" rx="18" fill="#111722" stroke="#283549"/>
+    <text x="64" y="262" fill="#8EA0B8" font-family="Inter,Segoe UI,Arial" font-size="14">System Health</text>
+    <text x="64" y="316" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial" font-size="44" font-weight="800">98%</text>
+    <rect x="230" y="258" width="84" height="32" rx="10" fill="#0E372E" stroke="#31D49B"/>
+    <text x="248" y="279" fill="#D5FFED" font-family="Inter,Segoe UI,Arial" font-size="12" font-weight="800">Stable</text>
+    <rect x="64" y="340" width="244" height="8" rx="4" fill="#222C3B"/>
+    <rect x="64" y="340" width="228" height="8" rx="4" fill="#31D49B"/>
+  </g>
+  <g>
+    <rect x="384" y="226" width="316" height="154" rx="18" fill="#111722" stroke="#283549"/>
+    <text x="408" y="262" fill="#8EA0B8" font-family="Inter,Segoe UI,Arial" font-size="14">Critical Alerts</text>
+    <text x="408" y="316" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial" font-size="44" font-weight="800">2</text>
+    <rect x="570" y="258" width="88" height="32" rx="10" fill="#4A1D23" stroke="#FF647C"/>
+    <text x="590" y="279" fill="#FFD7DE" font-family="Inter,Segoe UI,Arial" font-size="12" font-weight="800">Review</text>
+    <text x="408" y="350" fill="#91A1B7" font-family="Inter,Segoe UI,Arial" font-size="14">1 possible blade object, 1 unknown face</text>
+  </g>
+  <g>
+    <rect x="728" y="226" width="316" height="154" rx="18" fill="#111722" stroke="#283549"/>
+    <text x="752" y="262" fill="#8EA0B8" font-family="Inter,Segoe UI,Arial" font-size="14">AI Modules</text>
+    <text x="752" y="316" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial" font-size="44" font-weight="800">5/6</text>
+    <text x="752" y="350" fill="#91A1B7" font-family="Inter,Segoe UI,Arial" font-size="14">Motion, objects, critical, tracks, biometrics</text>
+  </g>
+  <g>
+    <rect x="1072" y="226" width="316" height="154" rx="18" fill="#111722" stroke="#283549"/>
+    <text x="1096" y="262" fill="#8EA0B8" font-family="Inter,Segoe UI,Arial" font-size="14">Event Throughput</text>
+    <text x="1096" y="316" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial" font-size="44" font-weight="800">42</text>
+    <text x="1096" y="350" fill="#91A1B7" font-family="Inter,Segoe UI,Arial" font-size="14">Last 24 hours, cooldown-normalized</text>
+  </g>
+
+  <rect x="40" y="412" width="862" height="420" rx="20" fill="#111722" stroke="#283549"/>
+  <text x="64" y="454" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial" font-size="20" font-weight="800">Recent Critical Timeline</text>
+  <g fill="#0B1018" stroke="#273244">
+    <rect x="64" y="486" width="814" height="74" rx="14"/>
+    <rect x="64" y="576" width="814" height="74" rx="14"/>
+    <rect x="64" y="666" width="814" height="74" rx="14"/>
+  </g>
+  <circle cx="98" cy="523" r="10" fill="#FF647C"/>
+  <text x="124" y="514" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial" font-size="15" font-weight="800">Possible blade object</text>
+  <text x="124" y="538" fill="#91A1B7" font-family="Inter,Segoe UI,Arial" font-size="13">North entrance - 94% confidence - confirmed across track</text>
+  <circle cx="98" cy="613" r="10" fill="#FBBF24"/>
+  <text x="124" y="604" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial" font-size="15" font-weight="800">Unknown person detected</text>
+  <text x="124" y="628" fill="#91A1B7" font-family="Inter,Segoe UI,Arial" font-size="13">Lobby camera - biometric module enabled</text>
+  <circle cx="98" cy="703" r="10" fill="#20D9EE"/>
+  <text x="124" y="694" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial" font-size="15" font-weight="800">Motion in restricted zone</text>
+  <text x="124" y="718" fill="#91A1B7" font-family="Inter,Segoe UI,Arial" font-size="13">Warehouse ROI - cooldown respected</text>
+
+  <rect x="934" y="412" width="454" height="420" rx="20" fill="#111722" stroke="#283549"/>
+  <text x="958" y="454" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial" font-size="20" font-weight="800">Quick Modules</text>
+  <g fill="#0B1018" stroke="#273244">
+    <rect x="958" y="488" width="184" height="96" rx="16"/>
+    <rect x="1170" y="488" width="184" height="96" rx="16"/>
+    <rect x="958" y="612" width="184" height="96" rx="16"/>
+    <rect x="1170" y="612" width="184" height="96" rx="16"/>
+  </g>
+  <text x="982" y="532" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial" font-size="16" font-weight="800">Cameras</text>
+  <text x="1194" y="532" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial" font-size="16" font-weight="800">Events</text>
+  <text x="982" y="656" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial" font-size="16" font-weight="800">AI Config</text>
+  <text x="1194" y="656" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial" font-size="16" font-weight="800">Biometrics</text>
+  <text x="982" y="558" fill="#91A1B7" font-family="Inter,Segoe UI,Arial" font-size="13">Live wall</text>
+  <text x="1194" y="558" fill="#91A1B7" font-family="Inter,Segoe UI,Arial" font-size="13">Review queue</text>
+  <text x="982" y="682" fill="#91A1B7" font-family="Inter,Segoe UI,Arial" font-size="13">Local models</text>
+  <text x="1194" y="682" fill="#91A1B7" font-family="Inter,Segoe UI,Arial" font-size="13">Known people</text>
+</svg>
+
